@@ -1,0 +1,24 @@
+{
+  "name": "com.afriendlypug.outfit-switcher",
+  "displayName": "Outfit Switcher",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Keeps a list of outfits on one VRChat avatar and uploads each as its own avatar. Picking an outfit sets the EditorOnly tags, active states and blueprint ID for the next upload.",
+  "author": {
+    "name": "afriendlypug",
+    "url": "https://github.com/afriendlypug"
+  },
+  "license": "MIT",
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.10.7"
+  },
+  "keywords": [
+    "editor",
+    "avatar",
+    "outfit",
+    "blueprint",
+    "vrchat"
+  ],
+  "documentationUrl": "https://github.com/AFriendlyPug/vrchat-packages/tree/main/Packages/com.afriendlypug.outfit-switcher",
+  "changelogUrl": "https://github.com/AFriendlyPug/vrchat-packages/blob/main/Packages/com.afriendlypug.outfit-switcher/CHANGELOG.md"
+}
