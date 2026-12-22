@@ -1,0 +1,22 @@
+{
+  "name": "com.afriendlypug.scene-aa",
+  "displayName": "Scene AA",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Adds anti-aliasing to the Unity editor's Scene view, using the Anti Aliasing level from Project Settings > Quality.",
+  "author": {
+    "name": "afriendlypug",
+    "url": "https://github.com/afriendlypug"
+  },
+  "license": "MIT",
+  "vpmDependencies": {},
+  "keywords": [
+    "editor",
+    "scene view",
+    "anti aliasing",
+    "msaa",
+    "vrchat"
+  ],
+  "documentationUrl": "https://github.com/AFriendlyPug/vrchat-packages/tree/main/Packages/com.afriendlypug.scene-aa",
+  "changelogUrl": "https://github.com/AFriendlyPug/vrchat-packages/blob/main/Packages/com.afriendlypug.scene-aa/CHANGELOG.md"
+}

@@ -10,7 +10,7 @@ on:
         options:
           - com.afriendlypug.folder-structure-creator
           - com.afriendlypug.outfit-switcher
-          - com.blueamulet.sceneaa
+          - com.afriendlypug.scene-aa
 
 jobs:
 
