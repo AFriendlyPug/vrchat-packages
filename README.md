@@ -33,11 +33,11 @@ Full details at [Converting Assets to a VPM Package](https://vcc.docs.vrchat.com
 
 ## 🤖 Setting up the Automation
 
-Create a repository variable with the name and value described below.
-For details on how to create repository variables, see [Creating Configuration Variables for a Repository](https://docs.github.com/en/actions/learn-github-actions/variables#creating-configuration-variables-for-a-repository).
-Make sure you are creating a **repository variable**, and not a **repository secret**.
+This repo holds several packages. To add another one:
 
-* `PACKAGE_NAME`: the name of your package, like `com.vrchat.demo-template`.
+* Put it in `Packages/<package id>`.
+* Add `!<package id>` to `Packages/.gitignore`.
+* Add its ID to the `package` options in [release.yml](.github/workflows/release.yml).
 
 Finally, go to the "Settings" page for your repo, then choose "Pages", and look for the heading "Build and deployment". Change the "Source" dropdown from "Deploy from a branch" to "GitHub Actions".
 
@@ -51,7 +51,7 @@ Some other notes:
 
 ## 🎉 Publishing a Release
 
-You can make a release by running the [Build Release](.github/workflows/release.yml) action. The version specified in your `package.json` file will be used to define the version of the release.
+Run the [Build Release](.github/workflows/release.yml) action and pick the package to release. The version comes from that package's `package.json`, and the release is tagged `<package id>-<version>`.
 
 ## 📃 Rebuilding the Listing
 
@@ -68,7 +68,7 @@ You are welcome to make your own changes to the automation process to make it fi
 ### Build Release Action
 [release.yml](/.github/workflows/release.yml)
 
-This is a composite action combining a variety of existing GitHub Actions and some shell commands to create both a .zip of your Package and a .unitypackage. It creates a release which is named for the `version` in the `package.json` file found in your target Package, and publishes the zip, the unitypackage and the package.json file to this release.
+This is a composite action combining a variety of existing GitHub Actions and some shell commands to create both a .zip of your Package and a .unitypackage. It creates a release named for the chosen package and the `version` in its `package.json` file, and publishes the zip, the unitypackage and the package.json file to this release.
 
 ### Build Repo Listing
 [build-listing.yml](.github/workflows/build-listing.yml)
